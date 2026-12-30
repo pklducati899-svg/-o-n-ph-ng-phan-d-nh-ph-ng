@@ -14,8 +14,8 @@ Dán prompt vào chế độ Build, chọn ứng dụng Android.
 
 **Thực tế:** (tự viết 2-3 câu: đã làm gì, kết quả ra sao)
 
-<img src="anh/02-prompt.png" alt="02-prompt" width="320">
-<img src="anh/03-ban-dau.png" alt="03-ban-dau" width="320">
+<img width="1917" height="1077" alt="image" src="https://github.com/user-attachments/assets/39a09bb5-ee25-4c09-866e-7e553567c4da" />
+
 
 ## 3. Chỉnh sửa
 
@@ -23,8 +23,8 @@ Ghi lỗi gặp phải, câu lệnh đã dùng để sửa và kết quả.
 
 **Thực tế:** (tự viết 2-3 câu: đã làm gì, kết quả ra sao)
 
-<img src="anh/04-loi.png" alt="04-loi" width="320">
-<img src="anh/05-da-sua.png" alt="05-da-sua" width="320">
+<img width="1637" height="307" alt="image" src="https://github.com/user-attachments/assets/e004ee02-e8c3-4a4b-98a9-1b812525523d" />
+
 
 ## 4. Xuất mã và mở bằng Android Studio
 
@@ -32,8 +32,8 @@ Xuất lên GitHub, đồng bộ Gradle, biên dịch.
 
 **Thực tế:** (tự viết 2-3 câu: đã làm gì, kết quả ra sao)
 
-<img src="anh/06-xuat-github.png" alt="06-xuat-github" width="320">
-<img src="anh/07-build.png" alt="07-build" width="320">
+<img width="1917" height="1077" alt="image" src="https://github.com/user-attachments/assets/de349377-c11c-46db-bb2e-c0998cbea806" />
+
 
 ## 5. Sản phẩm
 
@@ -41,10 +41,9 @@ Kiểm tra từng màn hình và chức năng.
 
 **Thực tế:** (tự viết 2-3 câu: đã làm gì, kết quả ra sao)
 
-<img src="anh/08-tin-tuc.png" alt="08-tin-tuc" width="320">
-<img src="anh/09-lich.png" alt="09-lich" width="320">
-<img src="anh/10-da-luu.png" alt="10-da-luu" width="320">
-<img src="anh/11-gioi-thieu.png" alt="11-gioi-thieu" width="320">
-<img src="anh/12-chi-tiet.png" alt="12-chi-tiet" width="320">
-<img src="anh/13-thu-vien-anh.png" alt="13-thu-vien-anh" width="320">
-<img src="anh/14-thong-bao.png" alt="14-thong-bao" width="320">
+<img width="1130" height="607" alt="image" src="https://github.com/user-attachments/assets/f0396e62-efa5-4ca8-869d-5d97f31f8592" />
+
+<img width="1152" height="597" alt="image" src="https://github.com/user-attachments/assets/5336ff3e-e8f5-4b01-81db-513fe48e8e39" />
+
+
+
