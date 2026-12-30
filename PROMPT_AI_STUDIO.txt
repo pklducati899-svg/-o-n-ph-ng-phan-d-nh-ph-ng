@@ -1,0 +1,18 @@
+Tạo ứng dụng Android "Tuổi trẻ Phan Đình Phùng" bằng Kotlin, Jetpack Compose, Material 3, giao diện tiếng Việt, cung cấp thông tin hoạt động Đoàn - Hội phường Phan Đình Phùng.
+
+GIAO DIỆN: xanh thanh niên, nền trắng, thanh điều hướng dưới 4 mục:
+1. Tin tức: danh sách hoạt động (tiêu đề, ngày, tóm tắt), lọc theo Đoàn/Hội, tìm kiếm.
+2. Lịch hoạt động: hoạt động sắp diễn ra, sắp theo ngày, hiện địa điểm.
+3. Đã lưu: bài đã đánh dấu và hoạt động đã đặt nhắc.
+4. Giới thiệu: tổ chức Đoàn - Hội phường và liên hệ.
+
+MÀN HÌNH CHI TIẾT
+- Nút "Đăng ký tham gia" mở registrationUrl. Ẩn nếu không có link, khóa nếu quá registrationDeadline.
+- Lưới ảnh từ trường images (Coil), bấm xem toàn màn hình, vuốt qua lại. Không có ảnh thì hiện "Chưa có ảnh".
+- Nhắc lịch bật/tắt, chọn trước 1 ngày hoặc 1 giờ, thông báo cục bộ, xin quyền thông báo, giữ lịch sau khi khởi động lại máy. Không cho đặt nhắc ở thời điểm đã qua.
+
+DỮ LIỆU
+Tải từ [URL raw của news.json], kéo để làm mới, lưu bản gần nhất để xem khi mất mạng. Chưa tải được thì dùng dữ liệu mẫu, ghi rõ "Dữ liệu mẫu". Không tự bịa tên cán bộ, số điện thoại, địa chỉ.
+news.json là một mảng, mỗi phần tử: id, title, organization ("Đoàn" hoặc "Hội"), summary, content, startTime, location, registrationUrl, registrationDeadline (yyyy-MM-ddTHH:mm, giờ Việt Nam), images (mảng URL).
+Đưa vào dữ liệu mẫu 4 hoạt động, gồm cả sắp diễn ra (năm 2027) và đã qua.
+Dự án phải biên dịch được bằng Android Studio.
